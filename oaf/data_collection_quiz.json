@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "1. 以下哪个库常用于Python网络爬虫？",
+      "options": [
+        {"value": "a", "text": "a. BeautifulSoup"},
+        {"value": "b", "text": "b. NumPy"},
+        {"value": "c", "text": "c. Pandas"},
+        {"value": "d", "text": "d. Matplotlib"}
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "q2",
+      "question": "2. 数据清洗的主要目的是？",
+      "options": [
+        {"value": "a", "text": "a. 增加数据量"},
+        {"value": "b", "text": "b. 提高数据质量"},
+        {"value": "c", "text": "c. 降低数据存储成本"},
+        {"value": "d", "text": "d. 加快数据传输速度"}
+      ],
+      "answer": "b"
+    },
+    {
+      "id": "q3",
+      "question": "3. 以下哪种不是常见的数据存储格式？",
+      "options": [
+        {"value": "a", "text": "a. CSV"},
+        {"value": "b", "text": "b. JSON"},
+        {"value": "c", "text": "c. XLSX"},
+        {"value": "d", "text": "d. TXT"}
+      ],
+      "answer": "d"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "1. 以下哪个库常用于Python数据分析？",
+      "options": [
+        {"value": "a", "text": "a. Pandas"},
+        {"value": "b", "text": "b. BeautifulSoup"},
+        {"value": "c", "text": "c. Flask"},
+        {"value": "d", "text": "d. Django"}
+      ],
+      "answer": "a"
+    },
+    {
+      "id": "q2",
+      "question": "2. 描述性统计分析不包括以下哪项？",
+      "options": [
+        {"value": "a", "text": "a. 均值"},
+        {"value": "b", "text": "b. 中位数"},
+        {"value": "c", "text": "c. 方差"},
+        {"value": "d", "text": "d. 假设检验"}
+      ],
+      "answer": "d"
+    },
+    {
+      "id": "q3",
+      "question": "3. 以下哪种图表适合展示数据的分布情况？",
+      "options": [
+        {"value": "a", "text": "a. 折线图"},
+        {"value": "b", "text": "b. 柱状图"},
+        {"value": "c", "text": "c. 散点图"},
+        {"value": "d", "text": "d. 直方图"}
+      ],
+      "answer": "d"
+    }
+  ]
+}

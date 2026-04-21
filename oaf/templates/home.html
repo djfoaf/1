@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zjh个人学习页面 - 课程导航</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .course-list {
+            list-style: none;
+            padding: 0;
+        }
+        .course-list li {
+            margin-bottom: 15px;
+        }
+        .course-list a {
+            display: block;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            border-left: 4px solid #4F46E5;
+        }
+        .course-list a:hover {
+            background-color: #e9ecef;
+            transform: translateX(5px);
+        }
+        .course-list i {
+            margin-right: 10px;
+            color: #4F46E5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fa fa-graduation-cap"></i> zjh个人学习页面 - 课程导航</h1>
+        <ul class="course-list">
+            <li><a href="index.html"><i class="fa fa-home"></i> 主页面</a></li>
+            <li><a href="python_basic.html"><i class="fa fa-code"></i> Python基础</a></li>
+            <li><a href="data_collection.html"><i class="fa fa-database"></i> 数据采集与处理</a></li>
+            <li><a href="data_analysis.html"><i class="fa fa-line-chart"></i> 数据分析技术</a></li>
+            <li><a href="database_tech.html"><i class="fa fa-database"></i> 数据库技术与应用</a></li>
+            <li><a href="financial_analysis.html"><i class="fa fa-money"></i> 企业财务数据分析</a></li>
+            <li><a href="applied_statistics.html"><i class="fa fa-bar-chart"></i> 应用统计实务</a></li>
+        </ul>
+    </div>
+</body>
+</html>

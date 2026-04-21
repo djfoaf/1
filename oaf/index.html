@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zjh个人学习页面</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#6366F1',
+                        accent: '#8B5CF6',
+                        green: '#10B981',
+                        blue: '#3B82F6',
+                        yellow: '#F59E0B',
+                        pink: '#EC4899',
+                        teal: '#14B8A6'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #667eea;
+        }
+        .dark-mode {
+            background-color: #1a1a2e !important;
+            color: #e6e6e6 !important;
+        }
+        .dark-mode .bg-white {
+            background-color: #16213e !important;
+        }
+        .dark-mode .text-gray-800 {
+            color: #e6e6e6 !important;
+        }
+        .dark-mode .text-gray-600 {
+            color: #b0b0b0 !important;
+        }
+        .dark-mode .course-card {
+            background-color: #16213e !important;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-r from-purple-600 to-blue-500 min-h-screen">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-md fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between py-4">
+                <!-- 左侧导航 -->
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="text-xl font-bold text-blue-600 nav-link">
+                        <i class="fa fa-home mr-2"></i>个人主页
+                    </a>
+                    <a href="#overview" class="nav-link">
+                        <i class="fa fa-chart-line mr-2"></i>学习总览
+                    </a>
+                    <a href="#profile" class="nav-link">
+                        <i class="fa fa-user mr-2"></i>个人信息
+                    </a>
+                </div>
+                
+                <!-- 右侧导航 -->
+                <div class="flex items-center space-x-4">
+                    <button id="dark-mode-toggle" class="p-2 rounded-full hover:bg-gray-100">
+                        <i class="fa fa-moon"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="container mx-auto px-4 pt-24 pb-12">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-8">
+                <h1 class="text-3xl font-bold text-white mb-2">zjh个人学习页面</h1>
+                <p class="text-white text-opacity-90">选择课程开始学习</p>
+            </div>
+            
+            <!-- 学习总览 -->
+            <div id="overview" class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6 text-gray-800">学习总览</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-blue-50 rounded-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-blue-600 mb-2">6</div>
+                        <div class="text-gray-600">总课程数</div>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-green-600 mb-2">0</div>
+                        <div class="text-gray-600">已完成课程</div>
+                    </div>
+                    <div class="bg-yellow-50 rounded-lg p-6 text-center">
+                        <div class="text-4xl font-bold text-yellow-600 mb-2">6</div>
+                        <div class="text-gray-600">待考试课程</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 个人信息 -->
+            <div id="profile" class="bg-white rounded-xl shadow-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6 text-gray-800">个人信息</h2>
+                <div class="flex items-center space-x-6">
+                    <div class="w-24 h-24 rounded-full bg-blue-100 flex items-center justify-center">
+                        <i class="fa fa-user text-4xl text-blue-600"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">zjh</h3>
+                        <p class="text-gray-600 mb-1">专业：计算机科学与技术</p>
+                        <p class="text-gray-600 mb-1">学习周期：2026年4月 - 2026年12月</p>
+                        <p class="text-gray-600">目标：掌握Python及数据分析相关技能</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="space-y-4">
+                <!-- Python基础 -->
+                <a href="python_basic.html" class="block bg-gradient-to-r from-blue-500 to-blue-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-blue-600 hover:to-blue-500 transition-all duration-300">
+                    <span>Python基础</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+                
+                <!-- 数据采集与处理 -->
+                <a href="data_collection.html" class="block bg-gradient-to-r from-green-500 to-green-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-green-600 hover:to-green-500 transition-all duration-300">
+                    <span>数据采集与处理</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+                
+                <!-- 数据分析技术 -->
+                <a href="data_analysis.html" class="block bg-gradient-to-r from-blue-500 to-blue-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-blue-600 hover:to-blue-500 transition-all duration-300">
+                    <span>数据分析技术</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+                
+                <!-- 数据库技术与应用 -->
+                <a href="database_tech.html" class="block bg-gradient-to-r from-yellow-500 to-yellow-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-yellow-600 hover:to-yellow-500 transition-all duration-300">
+                    <span>数据库技术与应用</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+                
+                <!-- 企业财务数据分析 -->
+                <a href="financial_analysis.html" class="block bg-gradient-to-r from-pink-500 to-pink-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-pink-600 hover:to-pink-500 transition-all duration-300">
+                    <span>企业财务数据分析</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+                
+                <!-- 应用统计实务 -->
+                <a href="applied_statistics.html" class="block bg-gradient-to-r from-teal-500 to-teal-400 rounded-lg shadow-lg p-6 text-white font-medium text-lg flex justify-between items-center hover:from-teal-600 hover:to-teal-500 transition-all duration-300">
+                    <span>应用统计实务</span>
+                    <i class="fa fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- 联系方式 -->
+        <div class="mt-8 text-center text-white">
+            <h3 class="text-xl font-semibold mb-4">联系方式</h3>
+            <p class="mb-2"><i class="fa fa-envelope mr-2"></i> 邮箱：example@example.com</p>
+            <p><i class="fa fa-phone mr-2"></i> 电话：123-4567-8910</p>
+        </div>
+    </div>
+    
+    <script>
+        // 暗黑模式切换
+        document.getElementById('dark-mode-toggle').addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const icon = this.querySelector('i');
+            if (icon.classList.contains('fa-moon')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun-o');
+            } else {
+                icon.classList.remove('fa-sun-o');
+                icon.classList.add('fa-moon');
+            }
+        });
+    </script>
+</body>
+</html>
